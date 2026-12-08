@@ -1,23 +1,23 @@
-### Hola, soy Christian Elizondo 👋
+### Hi there, I'm Christian Elizondo 👋
 
-Estudiante de 6.º semestre de **Ingeniería en Sistemas de Información y Ciencias de la Computación** en la Universidad Mariano Gálvez (Guatemala 🇬🇹). Me apasiona el desarrollo de software, la arquitectura de bases de datos y la resolución de problemas técnicos.
+I'm a 6th-semester **Information Systems & Computer Science Engineering** student at Universidad Mariano Gálvez (Guatemala 🇬🇹). I enjoy building reliable software, structuring relational databases, and solving technical problems.
 
-- 🔭 Actualmente desarrollando proyectos prácticos con **Oracle APEX, SQL/PL-SQL y C#**.
-- 🌱 Profundizando en arquitectura backend, contenedores con **Docker** y buenas prácticas de desarrollo.
-- 💼 Experiencia previa en soporte técnico de primer nivel y gestión operativa de datos.
-- 📫 Contáctame: **[LinkedIn](https://www.linkedin.com/in/christian-elizondo-5a37792b6/)**
+- 🔭 Currently building hands-on projects with **Oracle APEX, SQL/PL-SQL, and C#**.
+- 🌱 Deepening my skills in backend logic, containerized environments with **Docker**, and clean code practices.
+- 💼 Background in first-level IT support, troubleshooting, and operational data management.
+- 📫 Let's connect: **[LinkedIn](https://www.linkedin.com/in/christian-elizondo-5a37792b6/)**
 
 ---
 
-### 🛠️ Tecnologías y Herramientas
+### 🛠️ Tech Stack & Tools
 
-**Lenguajes y Desarrollo**
+**Languages & Development**
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-**Bases de Datos y Contenedores**
+**Databases & DevOps**
 ![Oracle](https://img.shields.io/badge/Oracle_APEX_%26_PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
@@ -25,6 +25,6 @@ Estudiante de 6.º semestre de **Ingeniería en Sistemas de Información y Cienc
 
 ---
 
-### 📊 Actividad en GitHub
+### 📊 GitHub Activity
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=christianeliz&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Christianeliz&show_icons=true&theme=tokyonight&hide_border=true)
