@@ -27,4 +27,4 @@ I'm a 6th-semester **Information Systems & Computer Science Engineering** studen
 
 ### 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Christianeliz&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=Christianeliz&theme=tokyonight&hide_border=true)
